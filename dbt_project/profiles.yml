@@ -1,0 +1,8 @@
+spotify_profile:
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/transformed/spotify_dw.duckdb
+      extensions:
+        - parquet
+  target: dev

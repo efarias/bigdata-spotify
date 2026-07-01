@@ -1,0 +1,23 @@
+name: 'spotify_analytics'
+version: '1.0.0'
+config-version: 2
+
+profile: 'spotify_profile'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  spotify_analytics:
+    staging:
+      +materialized: view
+    analytics:
+      +materialized: table
